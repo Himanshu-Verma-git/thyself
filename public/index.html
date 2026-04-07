@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminal Blog</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="scanlines"></div>
+    <div class="crt-flicker"></div>
+    
+    <button id="hamburger-btn" class="hamburger-btn" aria-label="Toggle Navigation">
+        ≡
+    </button>
+    
+    <nav id="navbar" class="navbar closed">
+        <div class="nav-content">
+            <h2 class="nav-title">Menu</h2>
+            <ul>
+                <li><a href="#" data-route="home">> Home</a></li>
+                <li><a href="#" data-route="about">> About me</a></li>
+                <li><a href="#" data-route="blogs">> Blogs</a></li>
+                <li><a href="#" data-route="projects">> Projects</a></li>
+                <li><a href="#" data-route="thoughts">> Thoughts</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main id="main-container" class="main-container">
+        <header class="header">
+            <pre class="ascii-logo">
+   __  __          ___   __                ___ __         
+  / / / /____ ____/ _ | / /__ _  _____    / _// /_  __  __
+ / /_/ // __// __/ __ |/ //  ' \/ _ \ \/ / _// __/ / /_/ /
+ \____//_/   \__/_/ |_/_//_/_/_/_//_/\__/_/  \__/  \__  / 
+                                                  /____/  
+            </pre>
+            <p class="subtitle">System online. Welcome, User.</p>
+        </header>
+
+        <div id="content-area" class="content-area">
+            <!-- Content will be injected here via JS -->
+            <p>Loading user environment <span class="blinking-cursor">_</span></p>
+        </div>
+    </main>
+
+    <!-- Adding marked.js and basic script logic -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>
